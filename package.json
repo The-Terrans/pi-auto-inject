@@ -13,7 +13,7 @@
   "bugs": {
     "url": "https://github.com/The-Terrans/pi-auto-inject/issues"
   },
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.26.0",
   "keywords": ["pi-package", "pi-extension", "file-injection", "agents.md"],
   "files": ["extensions"],
   "scripts": {
